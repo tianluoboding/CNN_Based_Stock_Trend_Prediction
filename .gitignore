@@ -1,0 +1,49 @@
+# 数据文件
+*.dat
+*.csv
+*.feather
+
+# 日志文件
+*.log
+*.log.gz
+*.pid
+
+# 模型文件（通常很大）
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.bak
+*.backup
+*.tmp
+
+# 如果需要保留某些小的示例数据或配置文件，可以用 ! 来排除规则
+# !example_data.csv
+

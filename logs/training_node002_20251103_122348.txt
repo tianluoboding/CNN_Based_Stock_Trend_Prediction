@@ -1,0 +1,360 @@
+Epoch   1 | 6732.5s | Train: Loss 0.7194 Acc 52.40% | Val: Loss 0.6817 Acc 55.55% AUC 0.5807 | Patience 0/5 NEW BEST
+Epoch   2 | 3074.0s | Train: Loss 0.6847 Acc 54.94% | Val: Loss 0.6813 Acc 55.60% AUC 0.5843 | Patience 0/5 NEW BEST
+Epoch   3 | 3030.6s | Train: Loss 0.6823 Acc 55.35% | Val: Loss 0.6796 Acc 55.85% AUC 0.5858 | Patience 0/5 NEW BEST
+Epoch   4 | 3032.5s | Train: Loss 0.6809 Acc 55.62% | Val: Loss 0.6789 Acc 56.05% AUC 0.5881 | Patience 0/5 NEW BEST
+Epoch   5 | 3035.9s | Train: Loss 0.6800 Acc 55.82% | Val: Loss 0.6796 Acc 55.84% AUC 0.5885 | Patience 0/5 NEW BEST
+Epoch   6 | 3041.8s | Train: Loss 0.6794 Acc 55.94% | Val: Loss 0.6789 Acc 56.01% AUC 0.5889 | Patience 0/5 NEW BEST
+Epoch   7 | 3036.9s | Train: Loss 0.6789 Acc 56.07% | Val: Loss 0.6782 Acc 56.09% AUC 0.5900 | Patience 0/5 NEW BEST
+Epoch   8 | 3032.4s | Train: Loss 0.6785 Acc 56.16% | Val: Loss 0.6777 Acc 56.25% AUC 0.5908 | Patience 0/5 NEW BEST
+Epoch   9 | 3032.3s | Train: Loss 0.6782 Acc 56.24% | Val: Loss 0.6780 Acc 56.22% AUC 0.5908 | Patience 0/5 NEW BEST
+Epoch  10 | 3042.8s | Train: Loss 0.6779 Acc 56.30% | Val: Loss 0.6775 Acc 56.33% AUC 0.5918 | Patience 0/5 NEW BEST
+Epoch  11 | 3038.8s | Train: Loss 0.6776 Acc 56.38% | Val: Loss 0.6776 Acc 56.25% AUC 0.5916 | Patience 1/5 
+Epoch  12 | 3037.0s | Train: Loss 0.6774 Acc 56.45% | Val: Loss 0.6775 Acc 56.32% AUC 0.5918 | Patience 2/5 
+Epoch  13 | 3042.7s | Train: Loss 0.6771 Acc 56.50% | Val: Loss 0.6773 Acc 56.36% AUC 0.5924 | Patience 0/5 NEW BEST
+Epoch  14 | 3038.1s | Train: Loss 0.6769 Acc 56.58% | Val: Loss 0.6778 Acc 56.18% AUC 0.5928 | Patience 0/5 NEW BEST
+Epoch  15 | 3035.1s | Train: Loss 0.6766 Acc 56.64% | Val: Loss 0.6770 Acc 56.44% AUC 0.5933 | Patience 0/5 NEW BEST
+Epoch  16 | 3024.4s | Train: Loss 0.6764 Acc 56.69% | Val: Loss 0.6771 Acc 56.42% AUC 0.5933 | Patience 0/5 NEW BEST
+Epoch  17 | 3030.6s | Train: Loss 0.6762 Acc 56.76% | Val: Loss 0.6772 Acc 56.42% AUC 0.5928 | Patience 1/5 
+Epoch  18 | 3036.6s | Train: Loss 0.6759 Acc 56.83% | Val: Loss 0.6770 Acc 56.42% AUC 0.5934 | Patience 0/5 NEW BEST
+Epoch  19 | 3033.9s | Train: Loss 0.6757 Acc 56.91% | Val: Loss 0.6768 Acc 56.46% AUC 0.5937 | Patience 0/5 NEW BEST
+Epoch  20 | 3037.4s | Train: Loss 0.6755 Acc 56.96% | Val: Loss 0.6768 Acc 56.47% AUC 0.5940 | Patience 0/5 NEW BEST
+Epoch  21 | 3053.6s | Train: Loss 0.6752 Acc 57.05% | Val: Loss 0.6772 Acc 56.42% AUC 0.5940 | Patience 1/5 
+Epoch  22 | 3033.2s | Train: Loss 0.6750 Acc 57.10% | Val: Loss 0.6768 Acc 56.49% AUC 0.5940 | Patience 2/5 
+Epoch  23 | 3030.0s | Train: Loss 0.6747 Acc 57.18% | Val: Loss 0.6767 Acc 56.52% AUC 0.5945 | Patience 0/5 NEW BEST
+Epoch  24 | 3036.5s | Train: Loss 0.6744 Acc 57.24% | Val: Loss 0.6771 Acc 56.50% AUC 0.5943 | Patience 1/5 
+Epoch  25 | 3038.7s | Train: Loss 0.6741 Acc 57.33% | Val: Loss 0.6768 Acc 56.53% AUC 0.5945 | Patience 2/5 
+Epoch  26 | 3031.4s | Train: Loss 0.6739 Acc 57.39% | Val: Loss 0.6767 Acc 56.53% AUC 0.5948 | Patience 0/5 NEW BEST
+Epoch  27 | 3026.6s | Train: Loss 0.6736 Acc 57.46% | Val: Loss 0.6767 Acc 56.55% AUC 0.5948 | Patience 0/5 NEW BEST
+Epoch  28 | 3030.2s | Train: Loss 0.6733 Acc 57.56% | Val: Loss 0.6768 Acc 56.55% AUC 0.5945 | Patience 1/5 
+Epoch  29 | 3035.9s | Train: Loss 0.6730 Acc 57.63% | Val: Loss 0.6765 Acc 56.60% AUC 0.5952 | Patience 0/5 NEW BEST
+Epoch  30 | 3040.7s | Train: Loss 0.6727 Acc 57.69% | Val: Loss 0.6765 Acc 56.63% AUC 0.5957 | Patience 0/5 NEW BEST
+Epoch  31 | 3032.5s | Train: Loss 0.6724 Acc 57.75% | Val: Loss 0.6765 Acc 56.67% AUC 0.5959 | Patience 0/5 NEW BEST
+Epoch  32 | 3032.2s | Train: Loss 0.6721 Acc 57.85% | Val: Loss 0.6763 Acc 56.68% AUC 0.5959 | Patience 0/5 NEW BEST
+Epoch  33 | 3044.9s | Train: Loss 0.6718 Acc 57.93% | Val: Loss 0.6764 Acc 56.69% AUC 0.5963 | Patience 0/5 NEW BEST
+Epoch  34 | 3036.1s | Train: Loss 0.6715 Acc 58.00% | Val: Loss 0.6763 Acc 56.68% AUC 0.5965 | Patience 0/5 NEW BEST
+Epoch  35 | 3040.9s | Train: Loss 0.6711 Acc 58.07% | Val: Loss 0.6764 Acc 56.69% AUC 0.5965 | Patience 0/5 NEW BEST
+Epoch  36 | 3040.7s | Train: Loss 0.6708 Acc 58.13% | Val: Loss 0.6764 Acc 56.75% AUC 0.5968 | Patience 0/5 NEW BEST
+Epoch  37 | 3040.0s | Train: Loss 0.6705 Acc 58.21% | Val: Loss 0.6761 Acc 56.77% AUC 0.5973 | Patience 0/5 NEW BEST
+Epoch  38 | 3032.5s | Train: Loss 0.6702 Acc 58.29% | Val: Loss 0.6763 Acc 56.70% AUC 0.5967 | Patience 1/5 
+Epoch  39 | 3029.2s | Train: Loss 0.6699 Acc 58.36% | Val: Loss 0.6761 Acc 56.78% AUC 0.5975 | Patience 0/5 NEW BEST
+Epoch  40 | 3030.3s | Train: Loss 0.6696 Acc 58.42% | Val: Loss 0.6760 Acc 56.82% AUC 0.5979 | Patience 0/5 NEW BEST
+Epoch  41 | 3031.9s | Train: Loss 0.6692 Acc 58.52% | Val: Loss 0.6760 Acc 56.84% AUC 0.5981 | Patience 0/5 NEW BEST
+Epoch  42 | 3030.0s | Train: Loss 0.6690 Acc 58.57% | Val: Loss 0.6761 Acc 56.82% AUC 0.5980 | Patience 1/5 
+Epoch  43 | 3028.1s | Train: Loss 0.6686 Acc 58.65% | Val: Loss 0.6757 Acc 56.89% AUC 0.5986 | Patience 0/5 NEW BEST
+Epoch  44 | 3026.3s | Train: Loss 0.6683 Acc 58.71% | Val: Loss 0.6757 Acc 56.90% AUC 0.5989 | Patience 0/5 NEW BEST
+Epoch  45 | 3025.0s | Train: Loss 0.6679 Acc 58.79% | Val: Loss 0.6757 Acc 56.96% AUC 0.5994 | Patience 0/5 NEW BEST
+Epoch  46 | 3026.2s | Train: Loss 0.6676 Acc 58.84% | Val: Loss 0.6759 Acc 56.93% AUC 0.5993 | Patience 1/5 
+Epoch  47 | 3028.9s | Train: Loss 0.6674 Acc 58.91% | Val: Loss 0.6756 Acc 56.97% AUC 0.5997 | Patience 0/5 NEW BEST
+Epoch  48 | 3041.6s | Train: Loss 0.6671 Acc 58.97% | Val: Loss 0.6757 Acc 56.97% AUC 0.5998 | Patience 0/5 NEW BEST
+Epoch  49 | 3043.0s | Train: Loss 0.6667 Acc 59.05% | Val: Loss 0.6755 Acc 57.03% AUC 0.6000 | Patience 0/5 NEW BEST
+Epoch  50 | 3040.6s | Train: Loss 0.6664 Acc 59.10% | Val: Loss 0.6754 Acc 57.04% AUC 0.6005 | Patience 0/5 NEW BEST
+Epoch  51 | 3029.0s | Train: Loss 0.6661 Acc 59.15% | Val: Loss 0.6754 Acc 57.04% AUC 0.6008 | Patience 0/5 NEW BEST
+Epoch  52 | 3032.2s | Train: Loss 0.6658 Acc 59.21% | Val: Loss 0.6752 Acc 57.09% AUC 0.6010 | Patience 0/5 NEW BEST
+Epoch  53 | 3040.1s | Train: Loss 0.6655 Acc 59.26% | Val: Loss 0.6752 Acc 57.12% AUC 0.6015 | Patience 0/5 NEW BEST
+Epoch  54 | 3045.7s | Train: Loss 0.6652 Acc 59.34% | Val: Loss 0.6752 Acc 57.16% AUC 0.6017 | Patience 0/5 NEW BEST
+Epoch  55 | 3040.1s | Train: Loss 0.6649 Acc 59.39% | Val: Loss 0.6749 Acc 57.18% AUC 0.6022 | Patience 0/5 NEW BEST
+Epoch  56 | 3043.2s | Train: Loss 0.6646 Acc 59.44% | Val: Loss 0.6751 Acc 57.19% AUC 0.6024 | Patience 0/5 NEW BEST
+Epoch  57 | 3034.1s | Train: Loss 0.6644 Acc 59.49% | Val: Loss 0.6751 Acc 57.21% AUC 0.6026 | Patience 0/5 NEW BEST
+Epoch  58 | 3031.5s | Train: Loss 0.6640 Acc 59.56% | Val: Loss 0.6752 Acc 57.19% AUC 0.6022 | Patience 1/5 
+Epoch  59 | 3028.0s | Train: Loss 0.6638 Acc 59.61% | Val: Loss 0.6745 Acc 57.27% AUC 0.6031 | Patience 0/5 NEW BEST
+Epoch  60 | 3034.3s | Train: Loss 0.6634 Acc 59.67% | Val: Loss 0.6747 Acc 57.26% AUC 0.6032 | Patience 0/5 NEW BEST
+Epoch  61 | 3045.7s | Train: Loss 0.6632 Acc 59.71% | Val: Loss 0.6746 Acc 57.31% AUC 0.6034 | Patience 0/5 NEW BEST
+Epoch  62 | 3037.2s | Train: Loss 0.6629 Acc 59.77% | Val: Loss 0.6746 Acc 57.33% AUC 0.6039 | Patience 0/5 NEW BEST
+Epoch  63 | 3044.9s | Train: Loss 0.6627 Acc 59.81% | Val: Loss 0.6748 Acc 57.38% AUC 0.6044 | Patience 0/5 NEW BEST
+Epoch  64 | 3048.8s | Train: Loss 0.6623 Acc 59.87% | Val: Loss 0.6744 Acc 57.38% AUC 0.6045 | Patience 0/5 NEW BEST
+Epoch  65 | 3035.1s | Train: Loss 0.6621 Acc 59.93% | Val: Loss 0.6746 Acc 57.36% AUC 0.6044 | Patience 1/5 
+Epoch  66 | 3033.0s | Train: Loss 0.6618 Acc 59.97% | Val: Loss 0.6742 Acc 57.44% AUC 0.6053 | Patience 0/5 NEW BEST
+Epoch  67 | 3034.4s | Train: Loss 0.6616 Acc 59.99% | Val: Loss 0.6743 Acc 57.38% AUC 0.6048 | Patience 1/5 
+Epoch  68 | 3043.6s | Train: Loss 0.6613 Acc 60.07% | Val: Loss 0.6741 Acc 57.44% AUC 0.6054 | Patience 0/5 NEW BEST
+Epoch  69 | 3057.1s | Train: Loss 0.6610 Acc 60.12% | Val: Loss 0.6739 Acc 57.48% AUC 0.6060 | Patience 0/5 NEW BEST
+Epoch  70 | 3039.5s | Train: Loss 0.6607 Acc 60.14% | Val: Loss 0.6739 Acc 57.47% AUC 0.6062 | Patience 0/5 NEW BEST
+Epoch  71 | 3043.7s | Train: Loss 0.6606 Acc 60.17% | Val: Loss 0.6740 Acc 57.44% AUC 0.6064 | Patience 0/5 NEW BEST
+Epoch  72 | 3040.8s | Train: Loss 0.6603 Acc 60.21% | Val: Loss 0.6739 Acc 57.54% AUC 0.6068 | Patience 0/5 NEW BEST
+Epoch  73 | 3042.5s | Train: Loss 0.6600 Acc 60.26% | Val: Loss 0.6738 Acc 57.52% AUC 0.6067 | Patience 1/5 
+Epoch  74 | 3038.2s | Train: Loss 0.6598 Acc 60.32% | Val: Loss 0.6735 Acc 57.61% AUC 0.6074 | Patience 0/5 NEW BEST
+Epoch  75 | 3039.8s | Train: Loss 0.6596 Acc 60.35% | Val: Loss 0.6736 Acc 57.61% AUC 0.6075 | Patience 0/5 NEW BEST
+Epoch  76 | 3042.8s | Train: Loss 0.6593 Acc 60.38% | Val: Loss 0.6736 Acc 57.58% AUC 0.6073 | Patience 1/5 
+Epoch  77 | 3041.9s | Train: Loss 0.6591 Acc 60.42% | Val: Loss 0.6735 Acc 57.65% AUC 0.6077 | Patience 0/5 NEW BEST
+Epoch  78 | 3048.9s | Train: Loss 0.6588 Acc 60.47% | Val: Loss 0.6732 Acc 57.65% AUC 0.6081 | Patience 0/5 NEW BEST
+Epoch  79 | 3037.9s | Train: Loss 0.6586 Acc 60.51% | Val: Loss 0.6732 Acc 57.71% AUC 0.6086 | Patience 0/5 NEW BEST
+Epoch  80 | 3040.8s | Train: Loss 0.6585 Acc 60.53% | Val: Loss 0.6732 Acc 57.68% AUC 0.6085 | Patience 1/5 
+Epoch  81 | 3037.9s | Train: Loss 0.6581 Acc 60.59% | Val: Loss 0.6735 Acc 57.72% AUC 0.6090 | Patience 0/5 NEW BEST
+Epoch  82 | 3045.3s | Train: Loss 0.6579 Acc 60.63% | Val: Loss 0.6733 Acc 57.70% AUC 0.6088 | Patience 1/5 
+Epoch  83 | 3046.3s | Train: Loss 0.6578 Acc 60.63% | Val: Loss 0.6734 Acc 57.75% AUC 0.6093 | Patience 0/5 NEW BEST
+Epoch  84 | 3040.8s | Train: Loss 0.6575 Acc 60.69% | Val: Loss 0.6731 Acc 57.78% AUC 0.6097 | Patience 0/5 NEW BEST
+Epoch  85 | 3040.7s | Train: Loss 0.6573 Acc 60.74% | Val: Loss 0.6730 Acc 57.77% AUC 0.6099 | Patience 0/5 NEW BEST
+Epoch  86 | 3030.8s | Train: Loss 0.6571 Acc 60.76% | Val: Loss 0.6733 Acc 57.79% AUC 0.6101 | Patience 0/5 NEW BEST
+Epoch  87 | 3043.7s | Train: Loss 0.6569 Acc 60.79% | Val: Loss 0.6726 Acc 57.80% AUC 0.6102 | Patience 0/5 NEW BEST
+Epoch  88 | 3039.5s | Train: Loss 0.6567 Acc 60.83% | Val: Loss 0.6734 Acc 57.75% AUC 0.6103 | Patience 0/5 NEW BEST
+Epoch  89 | 3041.1s | Train: Loss 0.6566 Acc 60.84% | Val: Loss 0.6729 Acc 57.82% AUC 0.6105 | Patience 0/5 NEW BEST
+Epoch  90 | 3039.8s | Train: Loss 0.6563 Acc 60.90% | Val: Loss 0.6725 Acc 57.84% AUC 0.6107 | Patience 0/5 NEW BEST
+Epoch  91 | 3037.7s | Train: Loss 0.6560 Acc 60.92% | Val: Loss 0.6724 Acc 57.90% AUC 0.6113 | Patience 0/5 NEW BEST
+Epoch  92 | 3030.5s | Train: Loss 0.6559 Acc 60.95% | Val: Loss 0.6724 Acc 57.94% AUC 0.6116 | Patience 0/5 NEW BEST
+Epoch  93 | 3046.4s | Train: Loss 0.6557 Acc 60.99% | Val: Loss 0.6727 Acc 57.89% AUC 0.6116 | Patience 1/5 
+Epoch  94 | 3041.8s | Train: Loss 0.6555 Acc 61.01% | Val: Loss 0.6727 Acc 57.91% AUC 0.6115 | Patience 2/5 
+Epoch  95 | 3043.2s | Train: Loss 0.6552 Acc 61.05% | Val: Loss 0.6724 Acc 57.94% AUC 0.6121 | Patience 0/5 NEW BEST
+Epoch  96 | 3041.0s | Train: Loss 0.6551 Acc 61.09% | Val: Loss 0.6726 Acc 57.96% AUC 0.6123 | Patience 0/5 NEW BEST
+Epoch  97 | 3034.5s | Train: Loss 0.6549 Acc 61.09% | Val: Loss 0.6721 Acc 57.97% AUC 0.6124 | Patience 0/5 NEW BEST
+Epoch  98 | 3039.4s | Train: Loss 0.6547 Acc 61.14% | Val: Loss 0.6720 Acc 58.00% AUC 0.6127 | Patience 0/5 NEW BEST
+Epoch  99 | 3039.4s | Train: Loss 0.6545 Acc 61.15% | Val: Loss 0.6719 Acc 57.99% AUC 0.6128 | Patience 0/5 NEW BEST
+Epoch 100 | 3041.5s | Train: Loss 0.6544 Acc 61.17% | Val: Loss 0.6725 Acc 58.02% AUC 0.6128 | Patience 0/5 NEW BEST
+Epoch   1 | 3038.6s | Train: Loss 0.7200 Acc 52.15% | Val: Loss 0.6811 Acc 55.63% AUC 0.5804 | Patience 0/5 NEW BEST
+Epoch   2 | 3035.9s | Train: Loss 0.6847 Acc 54.92% | Val: Loss 0.6805 Acc 55.69% AUC 0.5842 | Patience 0/5 NEW BEST
+Epoch   3 | 3042.3s | Train: Loss 0.6823 Acc 55.35% | Val: Loss 0.6792 Acc 55.93% AUC 0.5868 | Patience 0/5 NEW BEST
+Epoch   4 | 3043.9s | Train: Loss 0.6810 Acc 55.59% | Val: Loss 0.6789 Acc 55.96% AUC 0.5881 | Patience 0/5 NEW BEST
+Epoch   5 | 3040.3s | Train: Loss 0.6801 Acc 55.82% | Val: Loss 0.6795 Acc 55.78% AUC 0.5875 | Patience 1/5 
+Epoch   6 | 3056.3s | Train: Loss 0.6795 Acc 55.94% | Val: Loss 0.6785 Acc 56.07% AUC 0.5886 | Patience 0/5 NEW BEST
+Epoch   7 | 3048.6s | Train: Loss 0.6789 Acc 56.06% | Val: Loss 0.6783 Acc 56.11% AUC 0.5899 | Patience 0/5 NEW BEST
+Epoch   8 | 3042.2s | Train: Loss 0.6785 Acc 56.17% | Val: Loss 0.6781 Acc 56.20% AUC 0.5904 | Patience 0/5 NEW BEST
+Epoch   9 | 3032.9s | Train: Loss 0.6782 Acc 56.23% | Val: Loss 0.6778 Acc 56.26% AUC 0.5909 | Patience 0/5 NEW BEST
+Epoch  10 | 3032.5s | Train: Loss 0.6779 Acc 56.29% | Val: Loss 0.6777 Acc 56.27% AUC 0.5913 | Patience 0/5 NEW BEST
+Epoch  11 | 3031.8s | Train: Loss 0.6776 Acc 56.38% | Val: Loss 0.6776 Acc 56.29% AUC 0.5919 | Patience 0/5 NEW BEST
+Epoch  12 | 3034.8s | Train: Loss 0.6774 Acc 56.44% | Val: Loss 0.6774 Acc 56.32% AUC 0.5918 | Patience 1/5 
+Epoch  13 | 3039.8s | Train: Loss 0.6771 Acc 56.51% | Val: Loss 0.6775 Acc 56.33% AUC 0.5920 | Patience 0/5 NEW BEST
+Epoch  14 | 3731.9s | Train: Loss 0.6769 Acc 56.58% | Val: Loss 0.6772 Acc 56.37% AUC 0.5927 | Patience 0/5 NEW BEST
+Epoch  15 | 3661.4s | Train: Loss 0.6767 Acc 56.63% | Val: Loss 0.6772 Acc 56.39% AUC 0.5930 | Patience 0/5 NEW BEST
+Epoch  16 | 3072.3s | Train: Loss 0.6764 Acc 56.71% | Val: Loss 0.6771 Acc 56.41% AUC 0.5932 | Patience 0/5 NEW BEST
+Epoch  17 | 3031.6s | Train: Loss 0.6762 Acc 56.78% | Val: Loss 0.6772 Acc 56.37% AUC 0.5933 | Patience 0/5 NEW BEST
+Epoch  18 | 3035.7s | Train: Loss 0.6760 Acc 56.81% | Val: Loss 0.6769 Acc 56.44% AUC 0.5936 | Patience 0/5 NEW BEST
+Epoch  19 | 3030.5s | Train: Loss 0.6757 Acc 56.91% | Val: Loss 0.6773 Acc 56.42% AUC 0.5931 | Patience 1/5 
+Epoch  20 | 3037.4s | Train: Loss 0.6754 Acc 56.97% | Val: Loss 0.6769 Acc 56.46% AUC 0.5939 | Patience 0/5 NEW BEST
+Epoch  21 | 3044.3s | Train: Loss 0.6752 Acc 57.04% | Val: Loss 0.6767 Acc 56.49% AUC 0.5943 | Patience 0/5 NEW BEST
+Epoch  22 | 3032.9s | Train: Loss 0.6750 Acc 57.12% | Val: Loss 0.6767 Acc 56.48% AUC 0.5942 | Patience 1/5 
+Epoch  23 | 3031.9s | Train: Loss 0.6747 Acc 57.15% | Val: Loss 0.6767 Acc 56.48% AUC 0.5943 | Patience 0/5 NEW BEST
+Epoch  24 | 3035.9s | Train: Loss 0.6744 Acc 57.26% | Val: Loss 0.6767 Acc 56.48% AUC 0.5942 | Patience 1/5 
+Epoch  25 | 3049.0s | Train: Loss 0.6741 Acc 57.32% | Val: Loss 0.6768 Acc 56.57% AUC 0.5948 | Patience 0/5 NEW BEST
+Epoch  26 | 3048.8s | Train: Loss 0.6738 Acc 57.40% | Val: Loss 0.6767 Acc 56.50% AUC 0.5948 | Patience 0/5 NEW BEST
+Epoch  27 | 3038.2s | Train: Loss 0.6736 Acc 57.48% | Val: Loss 0.6767 Acc 56.52% AUC 0.5948 | Patience 0/5 NEW BEST
+Epoch  28 | 3034.7s | Train: Loss 0.6733 Acc 57.57% | Val: Loss 0.6764 Acc 56.62% AUC 0.5954 | Patience 0/5 NEW BEST
+Epoch  29 | 3051.1s | Train: Loss 0.6730 Acc 57.64% | Val: Loss 0.6765 Acc 56.60% AUC 0.5952 | Patience 1/5 
+Epoch  30 | 3037.6s | Train: Loss 0.6727 Acc 57.71% | Val: Loss 0.6765 Acc 56.60% AUC 0.5956 | Patience 0/5 NEW BEST
+Epoch  31 | 3036.1s | Train: Loss 0.6724 Acc 57.78% | Val: Loss 0.6768 Acc 56.55% AUC 0.5955 | Patience 1/5 
+Epoch  32 | 3037.3s | Train: Loss 0.6720 Acc 57.86% | Val: Loss 0.6764 Acc 56.64% AUC 0.5960 | Patience 0/5 NEW BEST
+Epoch  33 | 3031.6s | Train: Loss 0.6718 Acc 57.90% | Val: Loss 0.6762 Acc 56.67% AUC 0.5961 | Patience 0/5 NEW BEST
+Epoch  34 | 3040.2s | Train: Loss 0.6715 Acc 58.00% | Val: Loss 0.6761 Acc 56.72% AUC 0.5968 | Patience 0/5 NEW BEST
+Epoch  35 | 3048.0s | Train: Loss 0.6711 Acc 58.08% | Val: Loss 0.6766 Acc 56.71% AUC 0.5967 | Patience 1/5 
+Epoch  36 | 3040.4s | Train: Loss 0.6708 Acc 58.15% | Val: Loss 0.6762 Acc 56.73% AUC 0.5970 | Patience 0/5 NEW BEST
+Epoch  37 | 3052.4s | Train: Loss 0.6705 Acc 58.22% | Val: Loss 0.6761 Acc 56.75% AUC 0.5974 | Patience 0/5 NEW BEST
+Epoch  38 | 3040.0s | Train: Loss 0.6701 Acc 58.33% | Val: Loss 0.6762 Acc 56.74% AUC 0.5976 | Patience 0/5 NEW BEST
+Epoch  39 | 3039.9s | Train: Loss 0.6699 Acc 58.37% | Val: Loss 0.6761 Acc 56.82% AUC 0.5976 | Patience 0/5 NEW BEST
+Epoch  40 | 3041.6s | Train: Loss 0.6696 Acc 58.43% | Val: Loss 0.6761 Acc 56.81% AUC 0.5978 | Patience 0/5 NEW BEST
+Epoch  41 | 3039.3s | Train: Loss 0.6692 Acc 58.51% | Val: Loss 0.6762 Acc 56.78% AUC 0.5980 | Patience 0/5 NEW BEST
+Epoch  42 | 3042.1s | Train: Loss 0.6689 Acc 58.58% | Val: Loss 0.6757 Acc 56.86% AUC 0.5986 | Patience 0/5 NEW BEST
+Epoch  43 | 3038.9s | Train: Loss 0.6686 Acc 58.65% | Val: Loss 0.6758 Acc 56.90% AUC 0.5988 | Patience 0/5 NEW BEST
+Epoch  44 | 3043.9s | Train: Loss 0.6683 Acc 58.72% | Val: Loss 0.6756 Acc 56.91% AUC 0.5991 | Patience 0/5 NEW BEST
+Epoch  45 | 3046.4s | Train: Loss 0.6680 Acc 58.78% | Val: Loss 0.6758 Acc 56.89% AUC 0.5992 | Patience 0/5 NEW BEST
+Epoch  46 | 3043.8s | Train: Loss 0.6677 Acc 58.85% | Val: Loss 0.6756 Acc 56.96% AUC 0.5995 | Patience 0/5 NEW BEST
+Epoch  47 | 3048.2s | Train: Loss 0.6673 Acc 58.92% | Val: Loss 0.6757 Acc 56.95% AUC 0.5994 | Patience 1/5 
+Epoch  48 | 3042.8s | Train: Loss 0.6670 Acc 58.98% | Val: Loss 0.6757 Acc 56.94% AUC 0.5996 | Patience 0/5 NEW BEST
+Epoch  49 | 3035.4s | Train: Loss 0.6667 Acc 59.04% | Val: Loss 0.6754 Acc 57.01% AUC 0.6002 | Patience 0/5 NEW BEST
+Epoch  50 | 3040.0s | Train: Loss 0.6664 Acc 59.12% | Val: Loss 0.6753 Acc 57.04% AUC 0.6007 | Patience 0/5 NEW BEST
+Epoch  51 | 3034.8s | Train: Loss 0.6662 Acc 59.17% | Val: Loss 0.6752 Acc 57.08% AUC 0.6011 | Patience 0/5 NEW BEST
+Epoch  52 | 3039.3s | Train: Loss 0.6658 Acc 59.22% | Val: Loss 0.6753 Acc 57.11% AUC 0.6012 | Patience 0/5 NEW BEST
+Epoch  53 | 3038.9s | Train: Loss 0.6655 Acc 59.29% | Val: Loss 0.6752 Acc 57.09% AUC 0.6013 | Patience 0/5 NEW BEST
+Epoch  54 | 3054.9s | Train: Loss 0.6652 Acc 59.34% | Val: Loss 0.6752 Acc 57.13% AUC 0.6018 | Patience 0/5 NEW BEST
+Epoch  55 | 3053.9s | Train: Loss 0.6650 Acc 59.38% | Val: Loss 0.6750 Acc 57.18% AUC 0.6024 | Patience 0/5 NEW BEST
+Epoch  56 | 3042.7s | Train: Loss 0.6646 Acc 59.47% | Val: Loss 0.6748 Acc 57.21% AUC 0.6023 | Patience 1/5 
+Epoch  57 | 3044.9s | Train: Loss 0.6644 Acc 59.50% | Val: Loss 0.6748 Acc 57.21% AUC 0.6026 | Patience 0/5 NEW BEST
+Epoch  58 | 3038.3s | Train: Loss 0.6640 Acc 59.57% | Val: Loss 0.6747 Acc 57.26% AUC 0.6030 | Patience 0/5 NEW BEST
+Epoch  59 | 3063.1s | Train: Loss 0.6638 Acc 59.61% | Val: Loss 0.6749 Acc 57.27% AUC 0.6033 | Patience 0/5 NEW BEST
+Epoch  60 | 3038.9s | Train: Loss 0.6635 Acc 59.67% | Val: Loss 0.6748 Acc 57.27% AUC 0.6034 | Patience 0/5 NEW BEST
+Epoch  61 | 3038.4s | Train: Loss 0.6633 Acc 59.71% | Val: Loss 0.6745 Acc 57.31% AUC 0.6035 | Patience 0/5 NEW BEST
+Epoch  62 | 3035.6s | Train: Loss 0.6629 Acc 59.78% | Val: Loss 0.6743 Acc 57.35% AUC 0.6041 | Patience 0/5 NEW BEST
+Epoch  63 | 3033.8s | Train: Loss 0.6627 Acc 59.82% | Val: Loss 0.6744 Acc 57.38% AUC 0.6044 | Patience 0/5 NEW BEST
+Epoch  64 | 3037.6s | Train: Loss 0.6624 Acc 59.85% | Val: Loss 0.6746 Acc 57.35% AUC 0.6044 | Patience 0/5 NEW BEST
+Epoch  65 | 3034.1s | Train: Loss 0.6622 Acc 59.91% | Val: Loss 0.6742 Acc 57.38% AUC 0.6048 | Patience 0/5 NEW BEST
+Epoch  66 | 3038.7s | Train: Loss 0.6620 Acc 59.96% | Val: Loss 0.6743 Acc 57.42% AUC 0.6050 | Patience 0/5 NEW BEST
+Epoch  67 | 3044.5s | Train: Loss 0.6617 Acc 59.99% | Val: Loss 0.6742 Acc 57.42% AUC 0.6054 | Patience 0/5 NEW BEST
+Epoch  68 | 3045.4s | Train: Loss 0.6615 Acc 60.02% | Val: Loss 0.6740 Acc 57.45% AUC 0.6054 | Patience 0/5 NEW BEST
+Epoch  69 | 3051.0s | Train: Loss 0.6611 Acc 60.11% | Val: Loss 0.6742 Acc 57.47% AUC 0.6061 | Patience 0/5 NEW BEST
+Epoch  70 | 3047.8s | Train: Loss 0.6608 Acc 60.13% | Val: Loss 0.6742 Acc 57.43% AUC 0.6060 | Patience 1/5 
+Epoch  71 | 3040.4s | Train: Loss 0.6605 Acc 60.19% | Val: Loss 0.6742 Acc 57.48% AUC 0.6063 | Patience 0/5 NEW BEST
+Epoch  72 | 3056.6s | Train: Loss 0.6604 Acc 60.21% | Val: Loss 0.6737 Acc 57.53% AUC 0.6065 | Patience 0/5 NEW BEST
+Epoch  73 | 3047.1s | Train: Loss 0.6601 Acc 60.26% | Val: Loss 0.6737 Acc 57.55% AUC 0.6068 | Patience 0/5 NEW BEST
+Epoch  74 | 3038.8s | Train: Loss 0.6599 Acc 60.32% | Val: Loss 0.6737 Acc 57.55% AUC 0.6067 | Patience 1/5 
+Epoch  75 | 3034.3s | Train: Loss 0.6597 Acc 60.33% | Val: Loss 0.6736 Acc 57.59% AUC 0.6074 | Patience 0/5 NEW BEST
+Epoch  76 | 3044.6s | Train: Loss 0.6595 Acc 60.39% | Val: Loss 0.6738 Acc 57.61% AUC 0.6074 | Patience 0/5 NEW BEST
+Epoch  77 | 8189.6s | Train: Loss 0.6591 Acc 60.43% | Val: Loss 0.6736 Acc 57.63% AUC 0.6078 | Patience 0/5 NEW BEST
+Epoch  78 | 3046.1s | Train: Loss 0.6589 Acc 60.46% | Val: Loss 0.6732 Acc 57.66% AUC 0.6082 | Patience 0/5 NEW BEST
+Epoch  79 | 3038.9s | Train: Loss 0.6587 Acc 60.49% | Val: Loss 0.6734 Acc 57.67% AUC 0.6080 | Patience 1/5 
+Epoch  80 | 3035.6s | Train: Loss 0.6585 Acc 60.55% | Val: Loss 0.6735 Acc 57.68% AUC 0.6082 | Patience 0/5 NEW BEST
+Epoch  81 | 3035.1s | Train: Loss 0.6583 Acc 60.57% | Val: Loss 0.6731 Acc 57.69% AUC 0.6087 | Patience 0/5 NEW BEST
+Epoch  82 | 3045.3s | Train: Loss 0.6581 Acc 60.61% | Val: Loss 0.6734 Acc 57.69% AUC 0.6086 | Patience 1/5 
+Epoch  83 | 3040.4s | Train: Loss 0.6578 Acc 60.65% | Val: Loss 0.6729 Acc 57.75% AUC 0.6093 | Patience 0/5 NEW BEST
+Epoch  84 | 3040.6s | Train: Loss 0.6576 Acc 60.67% | Val: Loss 0.6730 Acc 57.77% AUC 0.6095 | Patience 0/5 NEW BEST
+Epoch  85 | 3037.6s | Train: Loss 0.6573 Acc 60.73% | Val: Loss 0.6729 Acc 57.81% AUC 0.6098 | Patience 0/5 NEW BEST
+Epoch  86 | 3046.7s | Train: Loss 0.6571 Acc 60.78% | Val: Loss 0.6729 Acc 57.82% AUC 0.6100 | Patience 0/5 NEW BEST
+Epoch  87 | 3034.5s | Train: Loss 0.6570 Acc 60.78% | Val: Loss 0.6728 Acc 57.82% AUC 0.6100 | Patience 1/5 
+Epoch  88 | 3036.6s | Train: Loss 0.6568 Acc 60.80% | Val: Loss 0.6728 Acc 57.85% AUC 0.6104 | Patience 0/5 NEW BEST
+Epoch  89 | 3034.9s | Train: Loss 0.6566 Acc 60.84% | Val: Loss 0.6730 Acc 57.82% AUC 0.6103 | Patience 1/5 
+Epoch  90 | 3035.4s | Train: Loss 0.6564 Acc 60.87% | Val: Loss 0.6728 Acc 57.88% AUC 0.6110 | Patience 0/5 NEW BEST
+Epoch  91 | 3038.6s | Train: Loss 0.6561 Acc 60.93% | Val: Loss 0.6725 Acc 57.84% AUC 0.6107 | Patience 1/5 
+Epoch  92 | 3039.8s | Train: Loss 0.6559 Acc 60.95% | Val: Loss 0.6727 Acc 57.90% AUC 0.6112 | Patience 0/5 NEW BEST
+Epoch  93 | 3048.6s | Train: Loss 0.6557 Acc 60.98% | Val: Loss 0.6723 Acc 57.97% AUC 0.6118 | Patience 0/5 NEW BEST
+Epoch  94 | 3040.0s | Train: Loss 0.6556 Acc 61.01% | Val: Loss 0.6726 Acc 57.89% AUC 0.6114 | Patience 1/5 
+Epoch  95 | 3042.8s | Train: Loss 0.6554 Acc 61.04% | Val: Loss 0.6725 Acc 57.98% AUC 0.6121 | Patience 0/5 NEW BEST
+Epoch  96 | 3047.7s | Train: Loss 0.6551 Acc 61.07% | Val: Loss 0.6722 Acc 58.00% AUC 0.6124 | Patience 0/5 NEW BEST
+Epoch  97 | 3038.3s | Train: Loss 0.6551 Acc 61.08% | Val: Loss 0.6724 Acc 57.96% AUC 0.6121 | Patience 1/5 
+Epoch  98 | 3036.0s | Train: Loss 0.6549 Acc 61.12% | Val: Loss 0.6723 Acc 57.97% AUC 0.6126 | Patience 0/5 NEW BEST
+Epoch  99 | 3040.3s | Train: Loss 0.6546 Acc 61.14% | Val: Loss 0.6722 Acc 58.00% AUC 0.6126 | Patience 0/5 NEW BEST
+Epoch 100 | 3032.2s | Train: Loss 0.6544 Acc 61.20% | Val: Loss 0.6719 Acc 58.04% AUC 0.6131 | Patience 0/5 NEW BEST
+Epoch   1 | 3044.2s | Train: Loss 0.7195 Acc 52.29% | Val: Loss 0.6835 Acc 54.84% AUC 0.5799 | Patience 0/5 NEW BEST
+Epoch   2 | 3069.3s | Train: Loss 0.6849 Acc 54.90% | Val: Loss 0.6810 Acc 55.51% AUC 0.5849 | Patience 0/5 NEW BEST
+Epoch   3 | 3036.1s | Train: Loss 0.6824 Acc 55.32% | Val: Loss 0.6791 Acc 55.98% AUC 0.5868 | Patience 0/5 NEW BEST
+Epoch   4 | 3033.8s | Train: Loss 0.6811 Acc 55.58% | Val: Loss 0.6787 Acc 56.05% AUC 0.5879 | Patience 0/5 NEW BEST
+Epoch   5 | 3049.8s | Train: Loss 0.6801 Acc 55.79% | Val: Loss 0.6784 Acc 56.10% AUC 0.5885 | Patience 0/5 NEW BEST
+Epoch   6 | 3036.0s | Train: Loss 0.6795 Acc 55.94% | Val: Loss 0.6783 Acc 56.08% AUC 0.5891 | Patience 0/5 NEW BEST
+Epoch   7 | 3036.2s | Train: Loss 0.6790 Acc 56.06% | Val: Loss 0.6781 Acc 56.20% AUC 0.5901 | Patience 0/5 NEW BEST
+Epoch   8 | 3037.5s | Train: Loss 0.6786 Acc 56.15% | Val: Loss 0.6781 Acc 56.17% AUC 0.5898 | Patience 1/5 
+Epoch   9 | 3039.2s | Train: Loss 0.6782 Acc 56.22% | Val: Loss 0.6785 Acc 56.16% AUC 0.5901 | Patience 0/5 NEW BEST
+Epoch  10 | 3034.8s | Train: Loss 0.6779 Acc 56.29% | Val: Loss 0.6775 Acc 56.29% AUC 0.5915 | Patience 0/5 NEW BEST
+Epoch  11 | 3044.1s | Train: Loss 0.6776 Acc 56.38% | Val: Loss 0.6776 Acc 56.26% AUC 0.5913 | Patience 1/5 
+Epoch  12 | 3031.6s | Train: Loss 0.6774 Acc 56.44% | Val: Loss 0.6773 Acc 56.35% AUC 0.5922 | Patience 0/5 NEW BEST
+Epoch  13 | 3037.3s | Train: Loss 0.6771 Acc 56.52% | Val: Loss 0.6772 Acc 56.37% AUC 0.5924 | Patience 0/5 NEW BEST
+Epoch  14 | 3039.8s | Train: Loss 0.6769 Acc 56.58% | Val: Loss 0.6774 Acc 56.31% AUC 0.5926 | Patience 0/5 NEW BEST
+Epoch  15 | 3055.8s | Train: Loss 0.6767 Acc 56.63% | Val: Loss 0.6772 Acc 56.39% AUC 0.5931 | Patience 0/5 NEW BEST
+Epoch  16 | 3049.1s | Train: Loss 0.6764 Acc 56.72% | Val: Loss 0.6771 Acc 56.40% AUC 0.5931 | Patience 1/5 
+Epoch  17 | 3034.3s | Train: Loss 0.6762 Acc 56.75% | Val: Loss 0.6769 Acc 56.42% AUC 0.5933 | Patience 0/5 NEW BEST
+Epoch  18 | 3037.7s | Train: Loss 0.6760 Acc 56.81% | Val: Loss 0.6771 Acc 56.40% AUC 0.5933 | Patience 1/5 
+Epoch  19 | 3040.3s | Train: Loss 0.6757 Acc 56.89% | Val: Loss 0.6768 Acc 56.47% AUC 0.5938 | Patience 0/5 NEW BEST
+Epoch  20 | 3039.6s | Train: Loss 0.6755 Acc 56.98% | Val: Loss 0.6768 Acc 56.46% AUC 0.5937 | Patience 1/5 
+Epoch  21 | 3038.8s | Train: Loss 0.6752 Acc 57.04% | Val: Loss 0.6771 Acc 56.45% AUC 0.5938 | Patience 2/5 
+Epoch  22 | 3037.9s | Train: Loss 0.6749 Acc 57.12% | Val: Loss 0.6768 Acc 56.48% AUC 0.5939 | Patience 0/5 NEW BEST
+Epoch  23 | 3034.4s | Train: Loss 0.6747 Acc 57.19% | Val: Loss 0.6767 Acc 56.52% AUC 0.5943 | Patience 0/5 NEW BEST
+Epoch  24 | 3035.0s | Train: Loss 0.6745 Acc 57.25% | Val: Loss 0.6766 Acc 56.54% AUC 0.5946 | Patience 0/5 NEW BEST
+Epoch  25 | 3040.3s | Train: Loss 0.6742 Acc 57.34% | Val: Loss 0.6767 Acc 56.53% AUC 0.5943 | Patience 1/5 
+Epoch  26 | 3040.3s | Train: Loss 0.6739 Acc 57.40% | Val: Loss 0.6765 Acc 56.58% AUC 0.5950 | Patience 0/5 NEW BEST
+Epoch  27 | 3038.6s | Train: Loss 0.6735 Acc 57.48% | Val: Loss 0.6766 Acc 56.56% AUC 0.5951 | Patience 0/5 NEW BEST
+Epoch  28 | 3042.1s | Train: Loss 0.6733 Acc 57.56% | Val: Loss 0.6767 Acc 56.56% AUC 0.5949 | Patience 1/5 
+Epoch  29 | 3045.4s | Train: Loss 0.6730 Acc 57.65% | Val: Loss 0.6766 Acc 56.60% AUC 0.5956 | Patience 0/5 NEW BEST
+Epoch  30 | 3042.7s | Train: Loss 0.6726 Acc 57.73% | Val: Loss 0.6765 Acc 56.59% AUC 0.5955 | Patience 1/5 
+Epoch  31 | 3048.8s | Train: Loss 0.6723 Acc 57.79% | Val: Loss 0.6766 Acc 56.64% AUC 0.5959 | Patience 0/5 NEW BEST
+Epoch  32 | 3040.5s | Train: Loss 0.6720 Acc 57.86% | Val: Loss 0.6763 Acc 56.68% AUC 0.5962 | Patience 0/5 NEW BEST
+Epoch  33 | 3037.7s | Train: Loss 0.6717 Acc 57.94% | Val: Loss 0.6763 Acc 56.70% AUC 0.5965 | Patience 0/5 NEW BEST
+Epoch  34 | 3039.3s | Train: Loss 0.6714 Acc 58.00% | Val: Loss 0.6763 Acc 56.66% AUC 0.5964 | Patience 1/5 
+Epoch  35 | 3037.0s | Train: Loss 0.6711 Acc 58.10% | Val: Loss 0.6760 Acc 56.73% AUC 0.5969 | Patience 0/5 NEW BEST
+Epoch  36 | 3044.4s | Train: Loss 0.6708 Acc 58.16% | Val: Loss 0.6763 Acc 56.73% AUC 0.5971 | Patience 0/5 NEW BEST
+Epoch  37 | 3033.8s | Train: Loss 0.6705 Acc 58.23% | Val: Loss 0.6762 Acc 56.74% AUC 0.5969 | Patience 1/5 
+Epoch  38 | 3035.9s | Train: Loss 0.6702 Acc 58.29% | Val: Loss 0.6760 Acc 56.76% AUC 0.5973 | Patience 0/5 NEW BEST
+Epoch  39 | 3038.1s | Train: Loss 0.6698 Acc 58.38% | Val: Loss 0.6761 Acc 56.74% AUC 0.5976 | Patience 0/5 NEW BEST
+Epoch  40 | 3055.9s | Train: Loss 0.6696 Acc 58.45% | Val: Loss 0.6761 Acc 56.80% AUC 0.5976 | Patience 1/5 
+Epoch  41 | 3035.2s | Train: Loss 0.6692 Acc 58.51% | Val: Loss 0.6762 Acc 56.80% AUC 0.5975 | Patience 2/5 
+Epoch  42 | 3041.2s | Train: Loss 0.6689 Acc 58.59% | Val: Loss 0.6759 Acc 56.84% AUC 0.5984 | Patience 0/5 NEW BEST
+Epoch  43 | 3037.9s | Train: Loss 0.6686 Acc 58.66% | Val: Loss 0.6757 Acc 56.90% AUC 0.5986 | Patience 0/5 NEW BEST
+Epoch  44 | 3036.3s | Train: Loss 0.6683 Acc 58.72% | Val: Loss 0.6756 Acc 56.91% AUC 0.5989 | Patience 0/5 NEW BEST
+Epoch  45 | 3041.0s | Train: Loss 0.6680 Acc 58.79% | Val: Loss 0.6758 Acc 56.94% AUC 0.5989 | Patience 0/5 NEW BEST
+Epoch  46 | 3045.3s | Train: Loss 0.6677 Acc 58.86% | Val: Loss 0.6758 Acc 56.95% AUC 0.5991 | Patience 0/5 NEW BEST
+Epoch  47 | 3041.6s | Train: Loss 0.6673 Acc 58.93% | Val: Loss 0.6754 Acc 56.99% AUC 0.5999 | Patience 0/5 NEW BEST
+Epoch  48 | 3048.3s | Train: Loss 0.6670 Acc 58.99% | Val: Loss 0.6756 Acc 56.97% AUC 0.5996 | Patience 1/5 
+Epoch  49 | 3036.1s | Train: Loss 0.6667 Acc 59.05% | Val: Loss 0.6756 Acc 56.99% AUC 0.6001 | Patience 0/5 NEW BEST
+Epoch  50 | 3041.4s | Train: Loss 0.6664 Acc 59.11% | Val: Loss 0.6752 Acc 57.06% AUC 0.6007 | Patience 0/5 NEW BEST
+Epoch  51 | 3040.4s | Train: Loss 0.6661 Acc 59.17% | Val: Loss 0.6753 Acc 57.05% AUC 0.6007 | Patience 0/5 NEW BEST
+Epoch  52 | 3037.5s | Train: Loss 0.6658 Acc 59.26% | Val: Loss 0.6753 Acc 57.05% AUC 0.6009 | Patience 0/5 NEW BEST
+Epoch  53 | 3118.0s | Train: Loss 0.6654 Acc 59.31% | Val: Loss 0.6750 Acc 57.12% AUC 0.6014 | Patience 0/5 NEW BEST
+Epoch  54 | 3101.4s | Train: Loss 0.6652 Acc 59.35% | Val: Loss 0.6750 Acc 57.12% AUC 0.6015 | Patience 0/5 NEW BEST
+Epoch  55 | 3036.9s | Train: Loss 0.6650 Acc 59.40% | Val: Loss 0.6750 Acc 57.13% AUC 0.6017 | Patience 0/5 NEW BEST
+Epoch  56 | 3035.0s | Train: Loss 0.6646 Acc 59.45% | Val: Loss 0.6750 Acc 57.15% AUC 0.6020 | Patience 0/5 NEW BEST
+Epoch  57 | 3033.6s | Train: Loss 0.6643 Acc 59.52% | Val: Loss 0.6748 Acc 57.20% AUC 0.6026 | Patience 0/5 NEW BEST
+Epoch  58 | 3035.2s | Train: Loss 0.6640 Acc 59.58% | Val: Loss 0.6750 Acc 57.18% AUC 0.6024 | Patience 1/5 
+Epoch  59 | 3039.9s | Train: Loss 0.6637 Acc 59.63% | Val: Loss 0.6748 Acc 57.22% AUC 0.6026 | Patience 0/5 NEW BEST
+Epoch  60 | 3043.0s | Train: Loss 0.6635 Acc 59.67% | Val: Loss 0.6749 Acc 57.25% AUC 0.6030 | Patience 0/5 NEW BEST
+Epoch  61 | 3039.2s | Train: Loss 0.6632 Acc 59.73% | Val: Loss 0.6749 Acc 57.24% AUC 0.6032 | Patience 0/5 NEW BEST
+Epoch  62 | 3045.0s | Train: Loss 0.6629 Acc 59.78% | Val: Loss 0.6745 Acc 57.34% AUC 0.6041 | Patience 0/5 NEW BEST
+Epoch  63 | 3063.5s | Train: Loss 0.6626 Acc 59.84% | Val: Loss 0.6746 Acc 57.34% AUC 0.6039 | Patience 1/5 
+Epoch  64 | 3101.8s | Train: Loss 0.6623 Acc 59.89% | Val: Loss 0.6744 Acc 57.38% AUC 0.6048 | Patience 0/5 NEW BEST
+Epoch  65 | 3065.8s | Train: Loss 0.6621 Acc 59.92% | Val: Loss 0.6746 Acc 57.33% AUC 0.6044 | Patience 1/5 
+Epoch  66 | 3071.7s | Train: Loss 0.6618 Acc 59.97% | Val: Loss 0.6743 Acc 57.37% AUC 0.6044 | Patience 2/5 
+Epoch  67 | 3042.4s | Train: Loss 0.6616 Acc 60.01% | Val: Loss 0.6741 Acc 57.43% AUC 0.6051 | Patience 0/5 NEW BEST
+Epoch  68 | 3101.2s | Train: Loss 0.6613 Acc 60.08% | Val: Loss 0.6740 Acc 57.45% AUC 0.6055 | Patience 0/5 NEW BEST
+Epoch  69 | 3038.8s | Train: Loss 0.6610 Acc 60.11% | Val: Loss 0.6741 Acc 57.44% AUC 0.6059 | Patience 0/5 NEW BEST
+Epoch  70 | 3044.8s | Train: Loss 0.6607 Acc 60.15% | Val: Loss 0.6741 Acc 57.50% AUC 0.6061 | Patience 0/5 NEW BEST
+Epoch  71 | 3043.1s | Train: Loss 0.6606 Acc 60.19% | Val: Loss 0.6738 Acc 57.50% AUC 0.6061 | Patience 0/5 NEW BEST
+Epoch  72 | 3055.2s | Train: Loss 0.6604 Acc 60.22% | Val: Loss 0.6736 Acc 57.51% AUC 0.6066 | Patience 0/5 NEW BEST
+Epoch  73 | 3040.7s | Train: Loss 0.6601 Acc 60.30% | Val: Loss 0.6742 Acc 57.51% AUC 0.6065 | Patience 1/5 
+Epoch  74 | 3038.5s | Train: Loss 0.6598 Acc 60.32% | Val: Loss 0.6740 Acc 57.54% AUC 0.6068 | Patience 0/5 NEW BEST
+Epoch  75 | 3042.5s | Train: Loss 0.6595 Acc 60.34% | Val: Loss 0.6740 Acc 57.60% AUC 0.6073 | Patience 0/5 NEW BEST
+Epoch  76 | 3048.3s | Train: Loss 0.6593 Acc 60.40% | Val: Loss 0.6736 Acc 57.58% AUC 0.6073 | Patience 1/5 
+Epoch  77 | 3051.5s | Train: Loss 0.6592 Acc 60.43% | Val: Loss 0.6736 Acc 57.61% AUC 0.6077 | Patience 0/5 NEW BEST
+Epoch  78 | 4506.6s | Train: Loss 0.6589 Acc 60.47% | Val: Loss 0.6733 Acc 57.63% AUC 0.6077 | Patience 0/5 NEW BEST
+Epoch  79 | 4500.9s | Train: Loss 0.6586 Acc 60.52% | Val: Loss 0.6735 Acc 57.69% AUC 0.6084 | Patience 0/5 NEW BEST
+Epoch  80 | 3049.2s | Train: Loss 0.6584 Acc 60.55% | Val: Loss 0.6732 Acc 57.69% AUC 0.6086 | Patience 0/5 NEW BEST
+Epoch  81 | 3043.9s | Train: Loss 0.6583 Acc 60.58% | Val: Loss 0.6732 Acc 57.71% AUC 0.6086 | Patience 1/5 
+Epoch  82 | 3051.1s | Train: Loss 0.6580 Acc 60.62% | Val: Loss 0.6736 Acc 57.66% AUC 0.6083 | Patience 2/5 
+Epoch  83 | 3042.7s | Train: Loss 0.6577 Acc 60.66% | Val: Loss 0.6730 Acc 57.74% AUC 0.6094 | Patience 0/5 NEW BEST
+Epoch  84 | 3037.2s | Train: Loss 0.6575 Acc 60.69% | Val: Loss 0.6730 Acc 57.78% AUC 0.6096 | Patience 0/5 NEW BEST
+Epoch  85 | 3045.4s | Train: Loss 0.6573 Acc 60.75% | Val: Loss 0.6731 Acc 57.72% AUC 0.6095 | Patience 1/5 
+Epoch  86 | 3043.6s | Train: Loss 0.6571 Acc 60.76% | Val: Loss 0.6729 Acc 57.80% AUC 0.6102 | Patience 0/5 NEW BEST
+Epoch  87 | 3064.4s | Train: Loss 0.6568 Acc 60.82% | Val: Loss 0.6732 Acc 57.75% AUC 0.6101 | Patience 1/5 
+Epoch  88 | 3040.5s | Train: Loss 0.6566 Acc 60.84% | Val: Loss 0.6733 Acc 57.75% AUC 0.6100 | Patience 2/5 
+Epoch  89 | 3038.9s | Train: Loss 0.6565 Acc 60.87% | Val: Loss 0.6729 Acc 57.84% AUC 0.6104 | Patience 0/5 NEW BEST
+Epoch  90 | 3048.2s | Train: Loss 0.6562 Acc 60.90% | Val: Loss 0.6728 Acc 57.84% AUC 0.6106 | Patience 0/5 NEW BEST
+Epoch  91 | 3036.6s | Train: Loss 0.6560 Acc 60.93% | Val: Loss 0.6724 Acc 57.90% AUC 0.6111 | Patience 0/5 NEW BEST
+Epoch  92 | 3037.3s | Train: Loss 0.6558 Acc 60.98% | Val: Loss 0.6724 Acc 57.86% AUC 0.6107 | Patience 1/5 
+Epoch  93 | 3047.6s | Train: Loss 0.6557 Acc 61.00% | Val: Loss 0.6726 Acc 57.87% AUC 0.6112 | Patience 0/5 NEW BEST
+Epoch  94 | 3048.3s | Train: Loss 0.6554 Acc 61.02% | Val: Loss 0.6724 Acc 57.95% AUC 0.6118 | Patience 0/5 NEW BEST
+Epoch  95 | 3043.6s | Train: Loss 0.6553 Acc 61.06% | Val: Loss 0.6723 Acc 57.96% AUC 0.6120 | Patience 0/5 NEW BEST
+Epoch  96 | 3070.1s | Train: Loss 0.6551 Acc 61.07% | Val: Loss 0.6720 Acc 57.95% AUC 0.6121 | Patience 0/5 NEW BEST
+Epoch  97 | 3044.0s | Train: Loss 0.6548 Acc 61.11% | Val: Loss 0.6723 Acc 57.96% AUC 0.6119 | Patience 1/5 
+Epoch  98 | 3042.9s | Train: Loss 0.6547 Acc 61.15% | Val: Loss 0.6722 Acc 57.98% AUC 0.6121 | Patience 0/5 NEW BEST
+Epoch  99 | 3035.3s | Train: Loss 0.6545 Acc 61.17% | Val: Loss 0.6720 Acc 58.03% AUC 0.6129 | Patience 0/5 NEW BEST
+Epoch 100 | 3033.9s | Train: Loss 0.6543 Acc 61.20% | Val: Loss 0.6720 Acc 58.02% AUC 0.6128 | Patience 1/5 
+Epoch   1 | 3039.7s | Train: Loss 0.7197 Acc 52.37% | Val: Loss 0.6815 Acc 55.53% AUC 0.5790 | Patience 0/5 NEW BEST
+Epoch   2 | 3042.1s | Train: Loss 0.6848 Acc 54.95% | Val: Loss 0.6843 Acc 54.75% AUC 0.5836 | Patience 0/5 NEW BEST
+Epoch   3 | 3037.8s | Train: Loss 0.6824 Acc 55.37% | Val: Loss 0.6799 Acc 55.65% AUC 0.5852 | Patience 0/5 NEW BEST
+Epoch   4 | 3038.2s | Train: Loss 0.6811 Acc 55.62% | Val: Loss 0.6789 Acc 56.04% AUC 0.5880 | Patience 0/5 NEW BEST
+Epoch   5 | 3034.4s | Train: Loss 0.6801 Acc 55.79% | Val: Loss 0.6787 Acc 56.11% AUC 0.5885 | Patience 0/5 NEW BEST
+Epoch   6 | 3038.5s | Train: Loss 0.6795 Acc 55.95% | Val: Loss 0.6786 Acc 56.08% AUC 0.5890 | Patience 0/5 NEW BEST
+Epoch   7 | 3043.4s | Train: Loss 0.6790 Acc 56.04% | Val: Loss 0.6781 Acc 56.12% AUC 0.5897 | Patience 0/5 NEW BEST
+Epoch   8 | 3040.1s | Train: Loss 0.6786 Acc 56.14% | Val: Loss 0.6779 Acc 56.25% AUC 0.5907 | Patience 0/5 NEW BEST
+Epoch   9 | 4150.8s | Train: Loss 0.6783 Acc 56.22% | Val: Loss 0.6780 Acc 56.21% AUC 0.5905 | Patience 1/5 
+Epoch  10 | 4337.0s | Train: Loss 0.6780 Acc 56.28% | Val: Loss 0.6776 Acc 56.27% AUC 0.5914 | Patience 0/5 NEW BEST
+Epoch  11 | 4336.5s | Train: Loss 0.6777 Acc 56.38% | Val: Loss 0.6775 Acc 56.30% AUC 0.5917 | Patience 0/5 NEW BEST
+Epoch  12 | 4327.7s | Train: Loss 0.6775 Acc 56.43% | Val: Loss 0.6775 Acc 56.28% AUC 0.5924 | Patience 0/5 NEW BEST
+Epoch  13 | 4359.0s | Train: Loss 0.6772 Acc 56.49% | Val: Loss 0.6773 Acc 56.35% AUC 0.5924 | Patience 1/5 
+Epoch  14 | 4371.7s | Train: Loss 0.6769 Acc 56.56% | Val: Loss 0.6772 Acc 56.38% AUC 0.5926 | Patience 0/5 NEW BEST
+Epoch  15 | 4373.2s | Train: Loss 0.6767 Acc 56.60% | Val: Loss 0.6772 Acc 56.37% AUC 0.5927 | Patience 0/5 NEW BEST
+Epoch  16 | 4323.2s | Train: Loss 0.6765 Acc 56.69% | Val: Loss 0.6772 Acc 56.37% AUC 0.5927 | Patience 1/5 
+Epoch  17 | 4323.6s | Train: Loss 0.6762 Acc 56.76% | Val: Loss 0.6771 Acc 56.41% AUC 0.5932 | Patience 0/5 NEW BEST
+Epoch  18 | 4325.9s | Train: Loss 0.6760 Acc 56.81% | Val: Loss 0.6769 Acc 56.46% AUC 0.5935 | Patience 0/5 NEW BEST
+Epoch  19 | 4961.7s | Train: Loss 0.6758 Acc 56.88% | Val: Loss 0.6769 Acc 56.43% AUC 0.5936 | Patience 0/5 NEW BEST
+Epoch  20 | 4453.9s | Train: Loss 0.6755 Acc 56.94% | Val: Loss 0.6770 Acc 56.45% AUC 0.5939 | Patience 0/5 NEW BEST
+Epoch  21 | 4304.7s | Train: Loss 0.6753 Acc 57.01% | Val: Loss 0.6769 Acc 56.44% AUC 0.5940 | Patience 0/5 NEW BEST
+Epoch  22 | 4312.2s | Train: Loss 0.6750 Acc 57.09% | Val: Loss 0.6768 Acc 56.48% AUC 0.5940 | Patience 1/5 
+Epoch  23 | 4307.1s | Train: Loss 0.6748 Acc 57.16% | Val: Loss 0.6768 Acc 56.49% AUC 0.5940 | Patience 0/5 NEW BEST
+Epoch  24 | 4310.3s | Train: Loss 0.6745 Acc 57.23% | Val: Loss 0.6770 Acc 56.46% AUC 0.5941 | Patience 0/5 NEW BEST
+Epoch  25 | 4301.9s | Train: Loss 0.6742 Acc 57.30% | Val: Loss 0.6768 Acc 56.48% AUC 0.5946 | Patience 0/5 NEW BEST
+Epoch  26 | 4306.5s | Train: Loss 0.6739 Acc 57.39% | Val: Loss 0.6766 Acc 56.56% AUC 0.5948 | Patience 0/5 NEW BEST
+Epoch  27 | 4316.6s | Train: Loss 0.6737 Acc 57.46% | Val: Loss 0.6766 Acc 56.52% AUC 0.5946 | Patience 1/5 
+Epoch  28 | 4333.1s | Train: Loss 0.6734 Acc 57.52% | Val: Loss 0.6765 Acc 56.57% AUC 0.5952 | Patience 0/5 NEW BEST
+Epoch  29 | 4302.1s | Train: Loss 0.6731 Acc 57.60% | Val: Loss 0.6767 Acc 56.55% AUC 0.5951 | Patience 1/5 
+Epoch  30 | 4311.7s | Train: Loss 0.6729 Acc 57.68% | Val: Loss 0.6765 Acc 56.60% AUC 0.5956 | Patience 0/5 NEW BEST
+Epoch  31 | 4306.5s | Train: Loss 0.6725 Acc 57.72% | Val: Loss 0.6764 Acc 56.65% AUC 0.5958 | Patience 0/5 NEW BEST
+Epoch  32 | 4311.5s | Train: Loss 0.6722 Acc 57.82% | Val: Loss 0.6765 Acc 56.63% AUC 0.5957 | Patience 1/5 
+Epoch  33 | 4313.2s | Train: Loss 0.6719 Acc 57.89% | Val: Loss 0.6763 Acc 56.66% AUC 0.5962 | Patience 0/5 NEW BEST
+Epoch  34 | 4651.1s | Train: Loss 0.6716 Acc 57.94% | Val: Loss 0.6763 Acc 56.71% AUC 0.5968 | Patience 0/5 NEW BEST
+Epoch  35 | 4521.0s | Train: Loss 0.6713 Acc 58.04% | Val: Loss 0.6763 Acc 56.69% AUC 0.5968 | Patience 1/5 
+Epoch  36 | 4118.5s | Train: Loss 0.6710 Acc 58.10% | Val: Loss 0.6762 Acc 56.73% AUC 0.5969 | Patience 0/5 NEW BEST
+Epoch  37 | 3041.9s | Train: Loss 0.6707 Acc 58.17% | Val: Loss 0.6761 Acc 56.74% AUC 0.5972 | Patience 0/5 NEW BEST
+Epoch  38 | 3048.6s | Train: Loss 0.6704 Acc 58.25% | Val: Loss 0.6761 Acc 56.73% AUC 0.5972 | Patience 0/5 NEW BEST
+Epoch  39 | 3039.5s | Train: Loss 0.6701 Acc 58.31% | Val: Loss 0.6761 Acc 56.76% AUC 0.5972 | Patience 1/5 
+Epoch  40 | 3040.8s | Train: Loss 0.6698 Acc 58.39% | Val: Loss 0.6760 Acc 56.83% AUC 0.5980 | Patience 0/5 NEW BEST
+Epoch  41 | 3040.1s | Train: Loss 0.6695 Acc 58.45% | Val: Loss 0.6758 Acc 56.86% AUC 0.5985 | Patience 0/5 NEW BEST
+Epoch  42 | 3046.3s | Train: Loss 0.6691 Acc 58.53% | Val: Loss 0.6760 Acc 56.84% AUC 0.5982 | Patience 1/5 
+Epoch  43 | 3043.6s | Train: Loss 0.6689 Acc 58.58% | Val: Loss 0.6758 Acc 56.88% AUC 0.5985 | Patience 0/5 NEW BEST
+Epoch  44 | 3036.2s | Train: Loss 0.6685 Acc 58.65% | Val: Loss 0.6761 Acc 56.88% AUC 0.5987 | Patience 0/5 NEW BEST
+Epoch  45 | 3039.6s | Train: Loss 0.6682 Acc 58.73% | Val: Loss 0.6757 Acc 56.93% AUC 0.5993 | Patience 0/5 NEW BEST
+Epoch  46 | 3056.0s | Train: Loss 0.6679 Acc 58.79% | Val: Loss 0.6758 Acc 56.92% AUC 0.5992 | Patience 1/5 
+Epoch  47 | 3050.0s | Train: Loss 0.6675 Acc 58.85% | Val: Loss 0.6754 Acc 57.00% AUC 0.6000 | Patience 0/5 NEW BEST
+Epoch  48 | 3041.6s | Train: Loss 0.6673 Acc 58.92% | Val: Loss 0.6756 Acc 56.98% AUC 0.5999 | Patience 1/5 
+Epoch  49 | 3038.1s | Train: Loss 0.6669 Acc 59.00% | Val: Loss 0.6756 Acc 57.00% AUC 0.6003 | Patience 0/5 NEW BEST
+Epoch  50 | 3039.8s | Train: Loss 0.6667 Acc 59.04% | Val: Loss 0.6753 Acc 57.06% AUC 0.6007 | Patience 0/5 NEW BEST
+Epoch  51 | 3090.7s | Train: Loss 0.6664 Acc 59.10% | Val: Loss 0.6754 Acc 57.06% AUC 0.6005 | Patience 1/5 
+Epoch  52 | 3041.7s | Train: Loss 0.6661 Acc 59.17% | Val: Loss 0.6751 Acc 57.08% AUC 0.6010 | Patience 0/5 NEW BEST
+Epoch  53 | 3037.0s | Train: Loss 0.6658 Acc 59.23% | Val: Loss 0.6755 Acc 57.10% AUC 0.6012 | Patience 0/5 NEW BEST
+Epoch  54 | 3039.7s | Train: Loss 0.6655 Acc 59.30% | Val: Loss 0.6752 Acc 57.09% AUC 0.6016 | Patience 0/5 NEW BEST
+Epoch  55 | 3130.2s | Train: Loss 0.6652 Acc 59.34% | Val: Loss 0.6753 Acc 57.11% AUC 0.6016 | Patience 0/5 NEW BEST
+Epoch  56 | 3116.4s | Train: Loss 0.6649 Acc 59.39% | Val: Loss 0.6750 Acc 57.15% AUC 0.6018 | Patience 0/5 NEW BEST
+Epoch  57 | 3157.6s | Train: Loss 0.6646 Acc 59.46% | Val: Loss 0.6752 Acc 57.17% AUC 0.6023 | Patience 0/5 NEW BEST
+Epoch  58 | 10704.6s | Train: Loss 0.6643 Acc 59.50% | Val: Loss 0.6751 Acc 57.22% AUC 0.6027 | Patience 0/5 NEW BEST
+Epoch  59 | 48750.0s | Train: Loss 0.6640 Acc 59.57% | Val: Loss 0.6747 Acc 57.23% AUC 0.6028 | Patience 0/5 NEW BEST
+Epoch  60 | 145818.6s | Train: Loss 0.6637 Acc 59.63% | Val: Loss 0.6747 Acc 57.25% AUC 0.6030 | Patience 0/5 NEW BEST
